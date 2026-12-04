@@ -33,7 +33,7 @@ They should therefore be understood as **handover-ready development versions**, 
 | Version | Repository contents | Approx. total file size |
 |---|---:|---:|
 | [Ver0.98](Ver0.98/) | 150 files | 1.70 MB |
-| [Ver0.99](Ver0.99/) | 100 files | 2.14 MB |
+| [Ver0.99](Ver0.99/) | 112 files | 2.14 MB |
 
 The folder counts and approximate sizes describe the files currently preserved in this repository. They are inventory figures, not measurements of installed application size.
 
