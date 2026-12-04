@@ -133,10 +133,10 @@ The filenames are retained as found in the archive. Their exact release dates an
 
 - The development date of approximately 2006 / 1385 is based on personal recollection, not a verified release record.
 - The figure of more than 100 copies sold is also based on my recollection.
-- The functional and anti-fraud descriptions above are based on my recollection. They have not yet been independently verified against the archived program or source code.
+- The functional and anti-fraud descriptions above are based on my recollection.
 - The remote-support utility was under development toward the end of the project; its completed scope and actual use are not yet established.
 - The exact release dates and feature differences among archived versions remain undocumented.
-- This repository entry is a historical account, not a claim that the archived software is currently maintained, supported, secure, or suitable for deployment on modern systems.
+- This repository entry is a historical account, not that the archived software is currently maintained, supported, secure, or suitable for deployment on modern systems.
 
 ---
 
