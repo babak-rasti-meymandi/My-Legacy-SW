@@ -1,0 +1,113 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit2H
+#define Unit2H
+//---------------------------------------------------------------------------
+#include <Classes.hpp>
+#include <Controls.hpp>
+#include <StdCtrls.hpp>
+#include <Forms.hpp>
+#include <Menus.hpp>
+#include <ExtCtrls.hpp>
+#include <Buttons.hpp>
+#include <DBGrids.hpp>
+#include <Grids.hpp>
+#include <Db.hpp>
+#include <DBTables.hpp>
+//---------------------------------------------------------------------------
+class TForm2 : public TForm
+{
+__published:	// IDE-managed Components
+   TMainMenu *MainMenu1;
+   TMenuItem *N1;
+   TMenuItem *N2;
+   TMenuItem *N3;
+   TMenuItem *N4;
+   TMenuItem *N5;
+   TMenuItem *N6;
+   TMenuItem *N7;
+   TMenuItem *N8;
+   TMenuItem *N9;
+   TMenuItem *N10;
+   TMenuItem *N11;
+   TMenuItem *N12;
+   TMenuItem *N13;
+   TMenuItem *N14;
+   TMenuItem *N15;
+   TMenuItem *N16;
+   TMenuItem *N17;
+   TMenuItem *N18;
+   TMenuItem *N19;
+   TMenuItem *N20;
+   TMenuItem *N21;
+   TMenuItem *N22;
+   TMenuItem *N23;
+   TPanel *Panel1;
+   TLabel *Label1;
+   TLabel *Label2;
+   TPanel *Panel2;
+   TEdit *Edit1;
+   TLabel *Label3;
+   TLabel *Label4;
+   TLabel *Label5;
+   TLabel *Label6;
+   TEdit *Edit2;
+   TEdit *Edit3;
+   TEdit *Edit4;
+   TLabel *Label7;
+   TEdit *Edit5;
+   TBitBtn *BitBtn1;
+   TBitBtn *BitBtn2;
+   TDBGrid *DBGrid1;
+   TDBGrid *DBGrid2;
+   TBitBtn *BitBtn3;
+   TBitBtn *BitBtn4;
+   TBitBtn *BitBtn5;
+   TDataSource *DataSource1;
+   TTable *CardexTable;
+   TDataSource *DataSource2;
+   TTable *KalaTable;
+   TPopupMenu *PopupMenu1;
+   TMenuItem *N24;
+   TMenuItem *N25;
+   TPopupMenu *PopupMenu2;
+   TMenuItem *N26;
+   TMenuItem *N27;
+   TMenuItem *N28;
+   TMenuItem *N29;
+   TMenuItem *N30;
+   TMenuItem *N31;
+   TMenuItem *N32;
+   TMenuItem *N33;
+   TMenuItem *N34;
+   TMenuItem *N35;
+   TMenuItem *N36;
+   TMenuItem *N37;
+   TMenuItem *N38;
+   TMenuItem *N39;
+   TMenuItem *N40;
+   TMenuItem *N41;
+   TMenuItem *N42;
+   TMenuItem *N43;
+   TButton *Button1;
+   void __fastcall Edit1KeyUp(TObject *Sender, WORD &Key,
+          TShiftState Shift);
+   void __fastcall Edit5KeyUp(TObject *Sender, WORD &Key,
+          TShiftState Shift);
+   void __fastcall Edit2KeyUp(TObject *Sender, WORD &Key,
+          TShiftState Shift);
+   void __fastcall Edit3KeyUp(TObject *Sender, WORD &Key,
+          TShiftState Shift);
+   void __fastcall Edit4KeyUp(TObject *Sender, WORD &Key,
+          TShiftState Shift);
+   void __fastcall BitBtn1Click(TObject *Sender);
+   void __fastcall BitBtn3Click(TObject *Sender);
+   void __fastcall BitBtn2Click(TObject *Sender);
+private:	// User declarations
+public:		// User declarations
+   __fastcall TForm2(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TForm2 *Form2;
+//---------------------------------------------------------------------------
+#endif
