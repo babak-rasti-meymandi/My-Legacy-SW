@@ -101,7 +101,7 @@ I evaluated it in two stages:
 1. **Controlled testing:** I first tested the application using test data in a separate, non-production environment.
 2. **Operational trial:** It was then tested for a period with real data in the customer's actual operating environment.
 
-After these evaluations, I considered the replacement suitable and supported the customer's decision to migrate. The successor product was known as **Matbakh** and subsequently came under the support of **UNBCO**.
+After these evaluations, I considered the replacement suitable and supported the customer's decision to migrate. The successor product was known as **Matbakh** (مطبخ) and subsequently came under the support of **UNBCO**.
 
 This episode is included as part of the product's lifecycle: it records a transition that I evaluated and endorsed, rather than suggesting that MarMar itself was a failed or unreliable system.
 
