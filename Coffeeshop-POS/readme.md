@@ -21,6 +21,10 @@ The application was developed using the same core technology environment as MarM
 - **Operating system:** Windows 98
 - **Persian-language support:** Parsa 99
 
+## Historical execution environment
+
+The application belongs to the 32-bit Windows era. I currently use a 64-bit computer, on which I have been unable to install the original compiler or run the archived applications. Therefore, the technical details recorded here are based on my recollection and have not been revalidated by compiling or executing the surviving build.
+
 ## Development and archived version
 
 The application evolved from the experience of developing MarMar POS. Development reached version **2.7**; further versions were not considered necessary for the project's purpose. Version 2.7 is the only surviving build currently available in this repository.
