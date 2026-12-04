@@ -1,6 +1,6 @@
 # MarMar POS
 
-**MarMar** was a Windows-based point-of-sale (POS) and business-management application developed for small businesses and retail operations. It began as a commissioned project for a major fast-food chain in Shiraz, Iran, and became the first software product I developed that achieved substantial repeat sales beyond a single client.
+**MarMar** was a Windows-based point-of-sale (POS), inventory-control, and small-business management application developed for small businesses and retail operations. It began as a commissioned project for a major fast-food chain in Shiraz, Iran, and became the first software product I developed that achieved substantial repeat sales beyond a single client.
 
 This project is part of my legacy software portfolio. The archived packages are preserved here as historical artifacts; the description below records the project context and development history based on my recollection.
 
@@ -9,12 +9,14 @@ This project is part of my legacy software portfolio. The archived packages are 
 | Item | Details |
 |---|---|
 | Product | MarMar POS |
-| Category | Point of Sale (POS) / small-business software |
+| Category | Point of Sale (POS), inventory control, and small-business software |
 | Approximate development period | c. 2006 (1385 in the Solar Hijri calendar) |
 | Primary development language | C++ |
 | Development environment | Borland C++Builder 5 |
+| Database | Borland Paradox |
 | Target operating system | Microsoft Windows 98 |
 | Persian-language environment | Parsa98 |
+| Initial deployment model | One computer, without a network connection |
 | Initial commissioning customer | A well-established fast-food chain operating ten branches in Shiraz, Iran |
 | Commercial reach | More than 100 copies sold, according to my recollection |
 
@@ -31,13 +33,54 @@ The owner shared practical observations and lessons learned from the operation w
 
 This made the project a business-process and requirements-engineering exercise as well as a technology migration.
 
+## Product functionality
+
+### Product coding and catalog management
+
+The application used a product-coding system. Items were first registered in the product catalog and assigned codes. The coding scheme was configurable around the customer's operational preferences: for example, a business could assign one group of products codes beginning with or represented by one number, another group by a different number, and so on. The intention was to make product codes easier for staff to remember and use.
+
+When a product code was entered during a sale, the application displayed the corresponding product name, price, and available stock.
+
+### Inventory management
+
+The inventory module maintained the stock quantity for each registered product. Low-stock warning thresholds could be configured, allowing the application to alert the operator when an item's remaining quantity approached its defined minimum.
+
+The sales workflow was connected to inventory. Once a sale was confirmed and finalized after payment, the quantities of the sold items were deducted from stock. If an invoice was changed at a customer's request, the relevant items were returned to inventory as part of the correction process.
+
+### Sales, invoices, and receipt printing
+
+The operator entered product codes to build an invoice. The application displayed each item's name and price, and the invoice total was calculated from its line items. The total was shown before the sale was finalized.
+
+The application was connected to a receipt printer for printing customer receipts.
+
+### Barcode support
+
+Barcode-reader support was added in the final year of the project's development. Earlier versions did not include this capability.
+
+## Operational controls and anti-fraud design
+
+A central requirement was to make it harder to manipulate sales and stock figures or conceal unauthorized changes.
+
+The controls I recall included:
+
+- **Invoices could not be deleted.** The application did not provide a way to erase an invoice as though the transaction had never existed.
+- **Changes were retained centrally.** Changes made to invoices and related operations were stored together, and the system administrator could inspect a list of changes.
+- **Sales and returns were cross-checked.** The application performed calculations and comparisons intended to make it difficult to manipulate figures by recording a product as sold and then returned, or by using such operations to alter the numbers improperly.
+- **Inventory movements were tied to the invoice workflow.** Finalizing a sale reduced stock, while invoice corrections returned the relevant items to inventory.
+
+These points describe the controls as I remember their intended behavior. The exact data structures, transaction rules, audit-record format, and implementation details have not yet been verified against the archived source or executable files. In particular, the description should not be read as a claim that the historical application implemented a modern tamper-proof audit-log architecture.
+
+## Deployment and support evolution
+
+In its early deployment, MarMar ran on a single computer without a network connection. The initial system should therefore be understood as a standalone installation, not as a networked multi-terminal or multi-branch platform.
+
+Toward the final period of my work on the project, I began developing a program intended to support remote repair and troubleshooting. At that time, internet access was not yet commonplace in the local environment, which made remote support a practical challenge. The precise capabilities and deployment status of that utility have not yet been established from the surviving materials.
+
 ## Development approach
 
 I used the existing DOS application as a functional and workflow reference, rather than treating the Windows version as an unrelated replacement.
 
-The work involved understanding the established system, retaining its required capabilities, and incorporating the additional control requirements identified with the business owner. The resulting application was developed in C++ using Borland C++Builder 5 for Windows 98, with Persian-language support provided through Parsa98.
-
-The specific anti-fraud mechanisms and their implementation details are not enumerated here. I would rather document those accurately from the surviving software and records than infer or invent technical features from the original project brief.
+The work involved understanding the established system, retaining its required capabilities, and incorporating the additional control requirements identified with the business owner. The resulting application was developed in C++ using Borland C++Builder 5 for Windows 98, with Borland Paradox as its database and Persian-language support provided through Parsa98.
 
 ## Commercial outcome
 
@@ -66,8 +109,11 @@ This episode is included as part of the product's lifecycle: it records a transi
 
 - **Language:** C++
 - **Compiler / IDE:** Borland C++Builder 5
+- **Database:** Borland Paradox
 - **Target operating system:** Windows 98
 - **Persian-language environment:** Parsa98
+- **Receipt output:** Receipt printer integration
+- **Input support:** Keyboard-based product-code entry; barcode-reader support added in the final year
 
 The original customer system that informed the project was DOS-based. The exact technologies used by that predecessor system have not yet been verified.
 
@@ -81,13 +127,15 @@ The repository currently preserves the following packages:
 - `Ver6.zip`
 - `Ver7.23.zip`
 
-The filenames are retained as found in the archive. Their exact release dates and the detailed differences between versions have not yet been documented.
+The filenames are retained as found in the archive. Their exact release dates and the detailed differences between versions have not yet been documented. Barcode-reader support, for example, was added only in the final year; it was not present in the earliest versions.
 
 ## Historical notes and limitations
 
 - The development date of approximately 2006 / 1385 is based on personal recollection, not a verified release record.
 - The figure of more than 100 copies sold is also based on my recollection.
-- A feature-by-feature description of the anti-fraud controls requires examination of the archived application and any surviving documentation.
+- The functional and anti-fraud descriptions above are based on my recollection. They have not yet been independently verified against the archived program or source code.
+- The remote-support utility was under development toward the end of the project; its completed scope and actual use are not yet established.
+- The exact release dates and feature differences among archived versions remain undocumented.
 - This repository entry is a historical account, not a claim that the archived software is currently maintained, supported, secure, or suitable for deployment on modern systems.
 
 ---
