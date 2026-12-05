@@ -20,8 +20,8 @@ The purpose of including it is to maintain a transparent record of past professi
 |---|---|
 | Project | LibraryMember |
 | Client | Zeus Company |
-| Development sequence | Versions 0–6 |
-| Version included in this archive | Final version (version 6) |
+| Development sequence | Versions 0.00–0.06 |
+| Version included in this archive | Final version (version 0.06) |
 | Earlier versions | Not included |
 
 ## Technical documentation
