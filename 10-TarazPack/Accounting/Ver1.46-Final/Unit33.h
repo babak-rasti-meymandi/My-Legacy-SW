@@ -1,0 +1,168 @@
+//---------------------------------------------------------------------------
+
+#ifndef Unit33H
+#define Unit33H
+//---------------------------------------------------------------------------
+#include <Classes.hpp>
+#include <Controls.hpp>
+#include <StdCtrls.hpp>
+#include <Forms.hpp>
+#include <ExtCtrls.hpp>
+#include <jpeg.hpp>
+#include <Qrctrls.hpp>
+#include <QuickRpt.hpp>
+//---------------------------------------------------------------------------
+class TForm33 : public TForm
+{
+__published:	// IDE-managed Components
+   TQuickRep *QuickRep1;
+   TQRBand *QRBand1;
+   TQRDBText *QRDBText7;
+   TQRShape *QRShape13;
+   TQRShape *QRShape14;
+   TQRShape *QRShape15;
+   TQRDBText *QRDBText8;
+   TQRShape *QRShape16;
+   TQRDBText *QRDBText9;
+   TQRShape *QRShape17;
+   TQRShape *QRShape18;
+   TQRDBText *QRDBText10;
+   TQRShape *QRShape19;
+   TQRDBText *QRDBText11;
+   TQRShape *QRShape20;
+   TQRDBText *QRDBText12;
+   TQRBand *QRBand2;
+   TQRShape *QRShape21;
+   TQRLabel *QRLabel14;
+   TQRLabel *QRLabel15;
+   TQRLabel *QRLabel16;
+   TQRSysData *QRSysData3;
+   TQRLabel *QRLabel17;
+   TQRLabel *QRLabel18;
+   TQRLabel *QRLabel19;
+   TQRLabel *QRLabel20;
+   TQRBand *QRBand3;
+   TQRImage *QRImage1;
+   TQRLabel *QRLabel21;
+   TQRLabel *QRLabel22;
+   TQRSysData *QRSysData4;
+   TQRShape *QRShape22;
+   TQRLabel *QRLabel23;
+   TQRLabel *QRLabel24;
+   TQRShape *QRShape23;
+   TQRShape *QRShape24;
+   TQRLabel *QRLabel25;
+   TQRShape *QRShape29;
+   TQRLabel *QRLabel26;
+   TQRShape *QRShape30;
+   TQRLabel *QRLabel27;
+   TQRLabel *QRLabel28;
+   TQRShape *QRShape31;
+   TQRShape *QRShape32;
+   TQRLabel *QRLabel29;
+   TQuickRep *QuickRep2;
+   TQRBand *QRBand4;
+   TQRShape *QRShape9;
+   TQRLabel *QRLabel12;
+   TQRLabel *QRLabel1;
+   TQRLabel *QRLabel2;
+   TQRLabel *QRLabel3;
+   TQRSysData *QRSysData1;
+   TQRShape *QRShape10;
+   TQRShape *QRShape1;
+   TQRShape *QRShape2;
+   TQRShape *QRShape3;
+   TQRLabel *QRLabel4;
+   TQRImage *QRImage2;
+   TQRLabel *QRLabel37;
+   TQRBand *QRBand5;
+   TQRShape *QRShape4;
+   TQRLabel *QRLabel5;
+   TQRSysData *QRSysData2;
+   TQRLabel *QRLabel6;
+   TQRLabel *QRLabel7;
+   TQRLabel *QRLabel34;
+   TQRShape *QRShape39;
+   TQRShape *QRShape40;
+   TQRLabel *QRLabel9;
+   TQRLabel *QRLabel8;
+   TQRBand *QRBand6;
+   TQRDBText *QRDBText6;
+   TQRDBText *QRDBText1;
+   TQRDBText *QRDBText2;
+   TQRShape *QRShape11;
+   TQRShape *QRShape12;
+   TQRShape *QRShape5;
+   TQRShape *QRShape6;
+   TQRShape *QRShape7;
+   TQRShape *QRShape8;
+   TQRLabel *QRLabel10;
+   TQRShape *QRShape25;
+   TQRShape *QRShape26;
+   TQRLabel *QRLabel11;
+   TQRLabel *QRLabel13;
+   TQRDBText *QRDBText3;
+   TQRDBText *QRDBText4;
+   TQRLabel *QRLabel30;
+   TQRShape *QRShape27;
+   TQRLabel *QRLabel31;
+   TQRShape *QRShape28;
+   TQuickRep *QuickRep3;
+   TQRBand *QRBand7;
+   TQRShape *QRShape33;
+   TQRLabel *QRLabel32;
+   TQRLabel *QRLabel33;
+   TQRLabel *QRLabel35;
+   TQRLabel *QRLabel36;
+   TQRSysData *QRSysData5;
+   TQRShape *QRShape34;
+   TQRShape *QRShape35;
+   TQRShape *QRShape36;
+   TQRShape *QRShape37;
+   TQRLabel *QRLabel38;
+   TQRImage *QRImage3;
+   TQRLabel *QRLabel39;
+   TQRLabel *QRLabel40;
+   TQRShape *QRShape38;
+   TQRLabel *QRLabel41;
+   TQRLabel *QRLabel42;
+   TQRBand *QRBand8;
+   TQRShape *QRShape41;
+   TQRLabel *QRLabel43;
+   TQRSysData *QRSysData6;
+   TQRLabel *QRLabel44;
+   TQRLabel *QRLabel45;
+   TQRLabel *QRLabel46;
+   TQRShape *QRShape42;
+   TQRShape *QRShape43;
+   TQRLabel *QRLabel47;
+   TQRLabel *QRLabel48;
+   TQRLabel *QRLabel49;
+   TQRShape *QRShape44;
+   TQRLabel *QRLabel50;
+   TQRShape *QRShape45;
+   TQRBand *QRBand9;
+   TQRDBText *QRDBText5;
+   TQRDBText *QRDBText13;
+   TQRDBText *QRDBText14;
+   TQRShape *QRShape46;
+   TQRShape *QRShape47;
+   TQRShape *QRShape48;
+   TQRShape *QRShape49;
+   TQRShape *QRShape50;
+   TQRShape *QRShape51;
+   TQRShape *QRShape52;
+   TQRDBText *QRDBText15;
+   TQRDBText *QRDBText16;
+   TQRDBText *QRDBText17;
+   TQRLabel *TarikhQRLabel1;
+   TQRLabel *TarikhQRLabel2;
+   TQRLabel *TarikhQRLabel3;
+private:	// User declarations
+public:		// User declarations
+   __fastcall TForm33(TComponent* Owner);
+};
+//---------------------------------------------------------------------------
+extern PACKAGE TForm33 *Form33;
+//---------------------------------------------------------------------------
+#endif
