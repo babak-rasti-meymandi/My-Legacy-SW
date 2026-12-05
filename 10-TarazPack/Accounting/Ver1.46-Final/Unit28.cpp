@@ -1,0 +1,14 @@
+//---------------------------------------------------------------------------
+#include <vcl.h>
+#pragma hdrstop
+#include "Unit1.h"
+#include "Unit28.h"
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TForm28 *Form28;
+//---------------------------------------------------------------------------
+__fastcall TForm28::TForm28(TComponent* Owner)
+   : TForm(Owner)
+{
+}
+//---------------------------------------------------------------------------

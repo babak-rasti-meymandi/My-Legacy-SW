@@ -1,0 +1,18 @@
+//---------------------------------------------------------------------------
+#include <vcl.h>
+#pragma hdrstop
+#include "Unit20.h"
+#pragma package(smart_init)
+#pragma resource "*.dfm"
+TForm20 *Form20;
+//---------------------------------------------------------------------------
+__fastcall TForm20::TForm20(TComponent* Owner)
+   : TForm(Owner)
+{
+}
+//---------------------------------------------------------------------------
+void __fastcall TForm20::BitBtn1Click(TObject *Sender)
+{
+   Close();
+}
+//---------------------------------------------------------------------------
