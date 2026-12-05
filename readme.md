@@ -6,6 +6,8 @@ This repository preserves selected projects from my earlier software-engineering
 
 The archive is intended as a concise technical and historical portfolio. It gives reviewers—particularly researchers, academics, and potential collaborators—a quick view of the problems addressed, the systems built, the technologies used, and the development experience represented by each project.
 
+> **Scope and portfolio context:** This is a selected archive, not a comprehensive record of my professional, engineering, or research activities. It documents a portion of my earlier software work; my broader work in software engineering, independent research, and Human–AI Engineering is not fully represented here. In particular, the **Babak AI Engineering Standard (BAES)** is a separate and more recent research and engineering initiative, documented in its own repository.
+
 > **How to use this repository:** Start with the project guide below. Each project title links to its folder, where a dedicated README provides further context and, where available, links to archived versions or source materials.
 
 ---
@@ -26,7 +28,7 @@ The archive is intended as a concise technical and historical portfolio. It give
 
 | Project | What it is | Engineering focus |
 |---|---|---|
-| [**TarazPack — Accounting and Inventory Suite**](10-TarazPack/) | A commercial accounting and inventory software project developed for Simorgh Taraz Pars, with a distribution target that included Iran Khodro dealerships. | Multi-level account coding, accounting documents and reporting, inventory valuation, multiple warehouses, stocktaking, cost allocation, user controls, and dealership-oriented workflows. The historical technical report describes the Taraz Accounting, Taraz Inventory, and Dealership Reception components. |
+| [**TarazPack — Accounting and Inventory Suite**](10-TarazPack/) | A commercial accounting and inventory software project developed for Simorgh Taraz Pars, with a distribution target that included Iran Khodro dealerships. **Documented development period: 2006–2007.** | Multi-level account coding, accounting documents and reporting, inventory valuation, multiple warehouses, stocktaking, cost allocation, user controls, and dealership-oriented workflows. A key engineering challenge was coordinating accounting, inventory valuation, and dealership reception within one integrated suite. The historical technical report describes the three components. |
 
 ### 3. Cryptography, ECDSA, and Blockchain Research
 
@@ -38,7 +40,7 @@ This section preserves selected research-oriented projects related to elliptic-c
 | [**BitcoinBaba**](20-ECDSA/BitcoinBaba/) | A Bitcoin-focused relative of the Arman256 research line, with Bitcoin address handling and RIPEMD-160 support. | Bitcoin address formats, cryptographic hash processing, and research into address/key-space behaviour and risk identification. |
 | [**BTC13KH**](20-ECDSA/BTC13KH/) | A Windows application for GPU-assisted Bitcoin address generation and experimentation with a publicly known Bitcoin puzzle challenge. | C++ and OpenCL, AMD GPU computing, batch processing, custom cryptographic components, cluster selection, and direct HASH160 comparison to avoid unnecessary Base58Check conversion during candidate matching. |
 
-**Publication note:** The ECDSA research section provides project descriptions and selected technical context; implementation source code is intentionally not published. The BTC13KH README also explains the scope of its archived documentation and the handling of sensitive key material.
+**Source-code note:** The ECDSA section provides project descriptions and selected technical context, but implementation source code—particularly operational key-search components—is intentionally not published. This is a deliberate scope and responsible-use decision: the archive documents the engineering work without distributing components that could be misused in attempts to discover or access private keys. The available documentation should not be interpreted as a complete, independently reproducible release.
 
 ---
 
@@ -69,7 +71,7 @@ Taken together, these projects document practical engineering work across severa
 5. **Incremental development and handover:** preserving successive versions and documenting the boundary between commissioned development and later ownership or continuation.
 6. **Performance-conscious computing:** working with large datasets, memory constraints, cryptographic operations, and GPU-accelerated processing.
 
-These are historical project records, not claims that the archived applications meet current security, compliance, or production-readiness standards.
+These are historical project records, not claims that the archived applications meet current security, compliance, or production-readiness standards. The archive prioritizes historical accuracy and the original technological context over retrofitting older systems to modern engineering conventions.
 
 ---
 
