@@ -11,5 +11,6 @@ The repository documents project capabilities and selected technical materials s
 A desktop research application for examining address/key-space behaviour, collecting datasets of weak or exposed-key addresses, identifying potentially dangerous or honeypot addresses, and providing cryptographic utilities.
 
 - [Arman256 project notes](Arman256/README.md)
+- [BitcoinBaba project notes](BitcoinBaba/README.md)
 
 Project descriptions are based on developer recollection and available historical materials. Claims and examples are identified as unverified where supporting records have not yet been reviewed.
