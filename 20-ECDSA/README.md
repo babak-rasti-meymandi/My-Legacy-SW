@@ -12,5 +12,6 @@ A desktop research application for examining address/key-space behaviour, collec
 
 - [Arman256 project notes](Arman256/README.md)
 - [BitcoinBaba project notes](BitcoinBaba/README.md)
+- [BTC13KH project notes](BTC13KH/README.md)
 
 Project descriptions are based on developer recollection and available historical materials. Claims and examples are identified as unverified where supporting records have not yet been reviewed.
