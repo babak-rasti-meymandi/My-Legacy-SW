@@ -10,7 +10,7 @@ This repository preserves the project as part of the developer's earlier profess
 
 ## Historical context
 
-At the time, some dealerships were still using DOS-based systems or substantially older accounting software. Taraz was developed as a more capable Windows-era alternative, with input from an accounting consultant who communicated practical accounting workflows, requirements, and operational details to the developer.
+At the time, some dealerships were still using DOS-based and even UNIX-based systems or substantially older accounting software. Taraz was developed as a more capable Windows-era alternative, with input from an accounting consultant who communicated practical accounting workflows, requirements, and operational details to the developer.
 
 The surviving technical report describes the first release cycle: initial coding began in Shahrivar 1385, and version **0.99.0 PreRelease** was completed on 25 Aban 1385 for review by the commissioning company. Feedback was then incorporated into the first customer release.
 
